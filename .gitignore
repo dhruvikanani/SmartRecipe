@@ -1,0 +1,21 @@
+# Environment & secrets
+backend/.env
+*.log
+
+# Node dependencies
+node_modules/
+backend/node_modules/
+
+# IDE caches
+.idea/
+backend/.idea/
+
+# Android Studio / Gradle build outputs
+SmartRecipe/.gradle/
+SmartRecipe/build/
+SmartRecipe/app/build/
+SmartRecipe/local.properties
+SmartRecipe/.idea/
+*.iml
+.DS_Store
+Thumbs.db
